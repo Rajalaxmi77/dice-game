@@ -1,15 +1,15 @@
 import React, { useState } from 'react'
 import styled from 'styled-components';
 
-export const NumberSelector = () => {
+export const NumberSelector = ({selectedNumber,setSelectedNumber}) => {
     const arrNumber=[1,2,3,4,5,6];
-    const [selectedNumber,setSelectedNumber]=useState();
+   
   return (
     <NumberSelectorContainer>
     <div className='flex'>
         {arrNumber.map((value,i)=>(
             <Box
-            isSelected={value===selectedNumber} 
+            isSelected={value==selectedNumber} 
             key={i} 
             onClick={() => setSelectedNumber(value)}>
                 {value}
